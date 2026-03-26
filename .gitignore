@@ -1,0 +1,30 @@
+## A streamlined .gitignore for modern .NET projects
+# Build
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Rider / VSCode
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test results
+TestResults/
+
+# NuGet
+packages/
+*.nupkg
+
+# Secrets
+appsettings.Development.json
